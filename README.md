@@ -1,38 +1,37 @@
-Hello World! 🌎
-👩💻 Amanda Freire
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Amanda Freire, Automation and Control Engineer" src="assets/banner-light.svg" width="100%">
+</picture>
 
-⚡ Certified Functional Safety Engineer (TÜV Rheinland) | Industrial Automation Expert | Data Science Enthusiast
+<p align="right"><b>English</b> · <a href="README.pt-BR.md">Português</a></p>
 
-About Me
-🔥 Current Focus: Bridging industrial automation with data science for predictive maintenance
-🏭 Core Expertise: Nuclear systems validation | Critical automation | IEC 61508/61511
-🤖 Tech Stack:
-PLCs: Siemens TIA Portal, Schneider M580, ABB, Beckhoff
-Data: Python (Pandas), Power BI, SQL
-Tools: Eplan, AutoCAD, Fluke test equipment
+Electrical engineer with 10+ years in industrial automation and control, including nuclear I&C for the Brazilian Navy's nuclear program and two years onsite at Framatome in France. Certified Functional Safety Engineer (TÜV Rheinland, IEC 61508 / 61511).
 
-Professional Journey
-From leading nuclear automation projects at Framatome France to implementing Industry 4.0 solutions at Atech/Embraer, I specialize in:
+I build small, documented projects to understand how control logic, data and safety behave in practice, and to show the reasoning, not just the result.
 
-Functional safety systems certification
-- IVVQ testing (Integration, Verification, Validation, Qualification)
-- Multinational team coordination
-- Industrial digital transformation
+### Projects
 
-Currently Learning
-🐍 Advanced Python for industrial data analysis
-📈 Machine learning applications in functional safety
-☁️ Cloud integration for industrial systems
+| Project | What it does |
+|---|---|
+| [AEGIS-SG](https://github.com/MandyFreire/safe-rl-steam-generator) | An RL/MPC agent controls steam-generator level while a deterministic runtime-assurance layer keeps it away from the protection setpoints. The protection layer contains no AI. |
+| [motorcontrolproject](https://github.com/MandyFreire/motorcontrolproject) | Reproducible comparison of PID, fuzzy PI and a neural network for DC motor speed, with Arduino firmware checked against the simulation. |
+| [diagnostico-io-clp](https://github.com/MandyFreire/diagnostico-io-clp) | I/O diagnostics in control logic: P&ID, functional description, cause and effect matrix, a Node-RED test bench and test results. |
+| [IMC-PID](https://github.com/MandyFreire/IMC-PID) | IMC-PID tuning for processes with dead time, compared with classic PID in Python, with a Siemens PLC implementation. |
 
-💼 LinkedIn
-https://www.linkedin.com/in/amandafreireengineer/
+More in [repositories](https://github.com/MandyFreire?tab=repositories), including an energy monitor on the BitDogLab board.
 
-🌐 Open to collaborations on automation/data fusion projects
+### Tools
 
-Current Project:
-Developing ML models for predictive maintenance in safety-critical systems
-⚡ I've troubleshooted automation systems in 3 languages - once during the same video call! (PT/FR/EN)
+| Area | Stack |
+|---|---|
+| Automation | Siemens TIA Portal · Schneider M580 · ABB · Beckhoff · Rockwell · Altus · IEC 61131-3 · Elipse E3 · Node-RED |
+| Languages | Python · C · JavaScript · SQL |
+| Data | Pandas · Power BI |
+| Engineering | Eplan · AutoCAD |
+| Embedded | Arduino · BitDogLab |
+| Standards | IEC 61508 / 61511 · IEC 61513 · IEEE 603 · IEC 62443 |
 
-<!---
-MandyFreire/MandyFreire is a ✨ special ✨ repository because its `README.md` 
---->
+### Find me
+
+[LinkedIn](https://www.linkedin.com/in/amandafreireengineer) · I write about IT/OT convergence, AI in automation and functional safety. Working in Portuguese, English and French.
