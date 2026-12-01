@@ -14,12 +14,12 @@ Construo projetos pequenos e documentados para entender, na prática, como lógi
 
 | Projeto | O que faz |
 |---|---|
-| [AEGIS-SG](https://github.com/MandyFreire/safe-rl-steam-generator) | Um agente de RL/MPC controla o nível de um gerador de vapor, enquanto uma camada determinística de garantia em tempo de execução o mantém longe dos setpoints de proteção. A camada de proteção não contém IA. |
+| [AEGIS-SG](https://github.com/MandyFreire/safe-rl-steam-generator) | Onde a IA pode ficar numa malha crítica: uma camada determinística de garantia contém um controlador não verificado no nível de um gerador de vapor, com proteção sem IA. Limitações documentadas. |
 | [motorcontrolproject](https://github.com/MandyFreire/motorcontrolproject) | Comparação reprodutível de PID, fuzzy PI e rede neural no controle de velocidade de motor CC, com firmware para Arduino conferido contra a simulação. |
 | [diagnostico-io-clp](https://github.com/MandyFreire/diagnostico-io-clp) | Diagnóstico de I/O em lógica de controle: P&ID, memorial descritivo, matriz de causa e efeito, bancada de teste em Node-RED e resultados. |
-| [IMC-PID](https://github.com/MandyFreire/IMC-PID) | Sintonia IMC-PID para processos com tempo morto, comparada ao PID clássico em Python, com implementação em CLP Siemens. |
+| [IMC-PID](https://github.com/MandyFreire/IMC-PID) | Sintonia IMC-PID para processos com tempo morto comparada a Ziegler-Nichols, com testes e exemplo no PID_Compact da Siemens. |
 
-Mais nos [repositórios](https://github.com/MandyFreire?tab=repositories), incluindo um monitor de energia na placa BitDogLab.
+Mais nos [repositórios](https://github.com/MandyFreire?tab=repositories), incluindo um monitor de energia na placa BitDogLab (Pico W, ThingSpeak).
 
 ### Ferramentas
 

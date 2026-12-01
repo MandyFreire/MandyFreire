@@ -14,12 +14,12 @@ I build small, documented projects to understand how control logic, data and saf
 
 | Project | What it does |
 |---|---|
-| [AEGIS-SG](https://github.com/MandyFreire/safe-rl-steam-generator) | An RL/MPC agent controls steam-generator level while a deterministic runtime-assurance layer keeps it away from the protection setpoints. The protection layer contains no AI. |
+| [AEGIS-SG](https://github.com/MandyFreire/safe-rl-steam-generator) | Where AI may sit in a safety-critical loop: a deterministic runtime-assurance layer contains a non-verified controller on a steam-generator level loop, with AI-free protection. Known limits documented. |
 | [motorcontrolproject](https://github.com/MandyFreire/motorcontrolproject) | Reproducible comparison of PID, fuzzy PI and a neural network for DC motor speed, with Arduino firmware checked against the simulation. |
 | [diagnostico-io-clp](https://github.com/MandyFreire/diagnostico-io-clp) | I/O diagnostics in control logic: P&ID, functional description, cause and effect matrix, a Node-RED test bench and test results. |
-| [IMC-PID](https://github.com/MandyFreire/IMC-PID) | IMC-PID tuning for processes with dead time, compared with classic PID in Python, with a Siemens PLC implementation. |
+| [IMC-PID](https://github.com/MandyFreire/IMC-PID) | IMC-PID tuning for processes with dead time versus Ziegler-Nichols, with tests and a Siemens PID_Compact example. |
 
-More in [repositories](https://github.com/MandyFreire?tab=repositories), including an energy monitor on the BitDogLab board.
+More in [repositories](https://github.com/MandyFreire?tab=repositories), including an energy monitor on the BitDogLab board (Pico W, ThingSpeak).
 
 ### Tools
 
